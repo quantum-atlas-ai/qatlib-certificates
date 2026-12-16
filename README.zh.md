@@ -1,8 +1,14 @@
-# Qatlib 计算证书
+<div align="center">
 
-[手动运行](https://github.com/quantum-atlas-ai/qatlib-certificates/actions/workflows/certificates.yml) · [引用清单](catalogue.json) · [英文说明](README.md)
+# Qatlib · 计算证书
 
-本仓直接保存 Gibbs 有限模型和独立的 Lean 检查，也可以引用其他仓库的固定标签。万篇计划的领域论文仍由各领域仓维护。只有在 Actions 中手动选择目标才运行。推送、标签、PR 和定时任务都不会自动触发。
+[English](README.md) · [手动运行](https://github.com/quantum-atlas-ai/qatlib-certificates/actions/workflows/certificates.yml) · [证书清单](catalogue.json) · [Apache-2.0](LICENSE) · [NOTICE](NOTICE)
+
+</div>
+
+本仓提供可按需核验的计算证书。部分证书包含本仓的 Lean 4 证明，其他证书引用上游仓库的固定版本。它们独立于 [Qatlib](https://github.com/quantum-atlas-ai/qatlib) 的默认构建。论文及勘误可在[论文库](https://quantum-atlas-ai.github.io/qatlib/papers.html)查阅。
+
+[验证工作流](.github/workflows/certificates.yml)仅在手动选择目标后运行。检查通过后可下载 GitHub Actions 产物。
 
 ## 领取与核验
 
