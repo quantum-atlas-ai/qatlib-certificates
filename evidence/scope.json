@@ -1,0 +1,1079 @@
+{
+  "Qatlib.Concepts.Coding.Decoding.CodingDecoding.CssTesters.CssPauli": [],
+  "Qatlib.Concepts.Dynamics.Thermal.GibbsSource.CkgBounds.CKGWeight": [
+    "Qatlib.Concepts.Dynamics.Thermal.GibbsSource.FormAlgebra.ParentWeightedForm",
+    "Qatlib.Concepts.Dynamics.Thermal.GibbsSource.CkgBounds.ParentResidual",
+    "Qatlib.Concepts.Dynamics.Thermal.QuantumGibbs.FormAlgebra.ParentBridge",
+    "Qatlib.Foundations.Discrete.Spectra.DirichletForm.KmsDirichlet.Basic"
+  ],
+  "Qatlib.Concepts.Dynamics.Thermal.GibbsSource.CkgBounds.ParentPairedForm": [
+    "Qatlib.Concepts.Dynamics.Thermal.GibbsSource.FormAlgebra.ParentWeightedForm",
+    "Qatlib.Concepts.Dynamics.Thermal.GibbsSource.FormAlgebra.ParentGap"
+  ],
+  "Qatlib.Concepts.Dynamics.Thermal.GibbsSource.CkgBounds.ParentResidual": [
+    "Qatlib.Concepts.Dynamics.Thermal.GibbsSource.FormAlgebra.ParentWeightedForm",
+    "Qatlib.Concepts.Dynamics.Thermal.GibbsSource.FormAlgebra.ParentGap",
+    "Qatlib.Concepts.Dynamics.Thermal.GibbsSource.CkgBounds.ParentPairedForm"
+  ],
+  "Qatlib.Concepts.Dynamics.Thermal.GibbsSource.FormAlgebra.ParentForm": [
+    "Qatlib.Concepts.Dynamics.Thermal.GibbsSource.FormAlgebra.ParentHamiltonian"
+  ],
+  "Qatlib.Concepts.Dynamics.Thermal.GibbsSource.FormAlgebra.ParentGap": [
+    "Qatlib.Concepts.Dynamics.Thermal.GibbsSource.FormAlgebra.ParentForm"
+  ],
+  "Qatlib.Concepts.Dynamics.Thermal.GibbsSource.FormAlgebra.ParentHamiltonian": [
+    "Qatlib.Concepts.Dynamics.Thermal.QuantumGibbs.FormAlgebra.ParentWeight"
+  ],
+  "Qatlib.Concepts.Dynamics.Thermal.GibbsSource.FormAlgebra.ParentWeightedForm": [
+    "Qatlib.Concepts.Dynamics.Thermal.GibbsSource.FormAlgebra.ParentForm"
+  ],
+  "Qatlib.Concepts.Dynamics.Thermal.GibbsSource.FormAlgebra.PauliCommutant": [
+    "Qatlib.Concepts.Coding.Decoding.CodingDecoding.CssTesters.CssPauli"
+  ],
+  "Qatlib.Concepts.Dynamics.Thermal.GibbsSource.FormAlgebra.PauliCommutantFin": [
+    "Qatlib.Concepts.Dynamics.Thermal.GibbsSource.FormAlgebra.PauliCommutant"
+  ],
+  "Qatlib.Concepts.Dynamics.Thermal.GibbsSource.SourceForms.FrequencyPushforward": [
+    "Qatlib.Concepts.Dynamics.Thermal.GibbsSource.CkgBounds.CKGWeight"
+  ],
+  "Qatlib.Concepts.Dynamics.Thermal.GibbsSource.SourceForms.FullMonomialDomination": [
+    "Qatlib.Concepts.Dynamics.Thermal.GibbsSource.SourceForms.FullSourceGapForm",
+    "Qatlib.Concepts.Dynamics.Thermal.GibbsSource.SourceForms.FullPauliSparse"
+  ],
+  "Qatlib.Concepts.Dynamics.Thermal.GibbsSource.SourceForms.FullPauliCoordinates": [
+    "Qatlib.Concepts.Dynamics.Thermal.GibbsSource.SourceForms.FullPauliSparse"
+  ],
+  "Qatlib.Concepts.Dynamics.Thermal.GibbsSource.SourceForms.FullPauliFamily": [
+    "Qatlib.Concepts.Dynamics.Thermal.GibbsSource.FormAlgebra.PauliCommutantFin"
+  ],
+  "Qatlib.Concepts.Dynamics.Thermal.GibbsSource.SourceForms.FullPauliSparse": [
+    "Qatlib.Concepts.Dynamics.Thermal.GibbsSource.SourceForms.FullPauliFamily"
+  ],
+  "Qatlib.Concepts.Dynamics.Thermal.GibbsSource.SourceForms.FullPhysicalSource": [
+    "Qatlib.Concepts.Dynamics.Thermal.GibbsSource.SourceForms.FullUnitaryTransport",
+    "Qatlib.Concepts.Dynamics.Thermal.GibbsSource.SourceForms.FullMonomialDomination"
+  ],
+  "Qatlib.Concepts.Dynamics.Thermal.GibbsSource.SourceForms.FullSourceGap": [
+    "Qatlib.Concepts.Dynamics.Thermal.GibbsSource.SourceForms.FullSourceKernel",
+    "Qatlib.Concepts.Dynamics.Thermal.GibbsSource.SourceForms.FullSpaceSechGapTransport",
+    "Qatlib.Concepts.Dynamics.Thermal.GibbsSource.SourceForms.FullSpaceGapEigenvalue"
+  ],
+  "Qatlib.Concepts.Dynamics.Thermal.GibbsSource.SourceForms.FullSourceGapForm": [
+    "Qatlib.Concepts.Dynamics.Thermal.GibbsSource.SourceForms.FullSourceGap"
+  ],
+  "Qatlib.Concepts.Dynamics.Thermal.GibbsSource.SourceForms.FullSourceKernel": [
+    "Qatlib.Concepts.Dynamics.Thermal.GibbsSource.SourceForms.SourceFrequencyKernel",
+    "Qatlib.Concepts.Dynamics.Thermal.GibbsSource.SourceForms.FullSpacePositivity",
+    "Qatlib.Concepts.Dynamics.Thermal.GibbsSource.SourceForms.FullSpaceGapNormalization"
+  ],
+  "Qatlib.Concepts.Dynamics.Thermal.GibbsSource.SourceForms.FullSpaceAssembly": [
+    "Qatlib.Concepts.Dynamics.Thermal.GibbsSource.SourceForms.MatrixUnitFactors"
+  ],
+  "Qatlib.Concepts.Dynamics.Thermal.GibbsSource.SourceForms.FullSpaceComparison": [
+    "Qatlib.Concepts.Dynamics.Thermal.GibbsSource.SourceForms.FullSpaceGibbs"
+  ],
+  "Qatlib.Concepts.Dynamics.Thermal.GibbsSource.SourceForms.FullSpaceGapEigenvalue": [
+    "Qatlib.Concepts.Dynamics.Thermal.GibbsSource.SourceForms.FullSpaceRayleighGap"
+  ],
+  "Qatlib.Concepts.Dynamics.Thermal.GibbsSource.SourceForms.FullSpaceGapGeometry": [
+    "Qatlib.Concepts.Dynamics.Thermal.GibbsSource.SourceForms.FullSpaceAssembly",
+    "Qatlib.Concepts.Dynamics.Thermal.GibbsSource.FormAlgebra.ParentGap"
+  ],
+  "Qatlib.Concepts.Dynamics.Thermal.GibbsSource.SourceForms.FullSpaceGapNormalization": [
+    "Qatlib.Concepts.Dynamics.Thermal.GibbsSource.SourceForms.FullSpaceRayleighGap",
+    "Qatlib.Concepts.Dynamics.Thermal.GibbsSource.SourceForms.FullSpaceGibbs"
+  ],
+  "Qatlib.Concepts.Dynamics.Thermal.GibbsSource.SourceForms.FullSpaceGapProjection": [
+    "Qatlib.Concepts.Dynamics.Thermal.GibbsSource.SourceForms.FullSpaceGapGeometry"
+  ],
+  "Qatlib.Concepts.Dynamics.Thermal.GibbsSource.SourceForms.FullSpaceGibbs": [
+    "Qatlib.Concepts.Dynamics.Thermal.GibbsSource.SourceForms.FullSpaceAssembly"
+  ],
+  "Qatlib.Concepts.Dynamics.Thermal.GibbsSource.SourceForms.FullSpacePositivity": [
+    "Qatlib.Concepts.Dynamics.Thermal.GibbsSource.SourceForms.FullSpaceGibbs"
+  ],
+  "Qatlib.Concepts.Dynamics.Thermal.GibbsSource.SourceForms.FullSpaceRayleighGap": [
+    "Qatlib.Concepts.Dynamics.Thermal.GibbsSource.SourceForms.FullSpaceGapProjection",
+    "Qatlib.Concepts.Dynamics.Thermal.GibbsSource.SourceForms.FullSpaceRayleighMinimum"
+  ],
+  "Qatlib.Concepts.Dynamics.Thermal.GibbsSource.SourceForms.FullSpaceRayleighMinimum": [
+    "Qatlib.Concepts.Dynamics.Thermal.GibbsSource.SourceForms.FullSpaceGapGeometry"
+  ],
+  "Qatlib.Concepts.Dynamics.Thermal.GibbsSource.SourceForms.FullSpaceSechGapTransport": [
+    "Qatlib.Concepts.Dynamics.Thermal.GibbsSource.SourceForms.FullSpaceSechSchur",
+    "Qatlib.Concepts.Dynamics.Thermal.GibbsSource.SourceForms.FullSpaceGapGeometry"
+  ],
+  "Qatlib.Concepts.Dynamics.Thermal.GibbsSource.SourceForms.FullSpaceSechSchur": [
+    "Qatlib.Foundations.Operator.Spectrum.SpectralForms.CauchyKernel.FullSpaceCauchy",
+    "Qatlib.Concepts.Dynamics.Thermal.GibbsSource.SourceForms.FullSpaceComparison",
+    "Qatlib.Concepts.Dynamics.Thermal.GibbsSource.SourceForms.FullSpacePositivity"
+  ],
+  "Qatlib.Concepts.Dynamics.Thermal.GibbsSource.SourceForms.FullUnitaryTransport": [
+    "Qatlib.Concepts.Dynamics.Thermal.GibbsSource.SourceForms.FullSourceGapForm"
+  ],
+  "Qatlib.Concepts.Dynamics.Thermal.GibbsSource.SourceForms.LocalPauliNormalization": [
+    "Qatlib.Concepts.Dynamics.Thermal.GibbsSource.SourceForms.NormalizedPauli"
+  ],
+  "Qatlib.Concepts.Dynamics.Thermal.GibbsSource.SourceForms.MatrixUnitFactors": [
+    "Qatlib.Concepts.Dynamics.Thermal.QuantumGibbs.FormAlgebra.ParentBridge",
+    "Qatlib.Concepts.Dynamics.Thermal.GibbsSource.CkgBounds.CKGWeight"
+  ],
+  "Qatlib.Concepts.Dynamics.Thermal.GibbsSource.SourceForms.NormalizedPauli": [
+    "Qatlib.Concepts.Dynamics.Thermal.GibbsSource.SourceForms.FullPauliFamily",
+    "Qatlib.Concepts.Dynamics.Thermal.QuantumGibbs.FormAlgebra.ParentBridge"
+  ],
+  "Qatlib.Concepts.Dynamics.Thermal.GibbsSource.SourceForms.PhaseAlgebra": [
+    "Qatlib.Concepts.Dynamics.Thermal.GibbsSource.SourceForms.FullUnitaryTransport"
+  ],
+  "Qatlib.Concepts.Dynamics.Thermal.GibbsSource.SourceForms.PhysicalCoordinates": [
+    "Qatlib.Concepts.Dynamics.Thermal.GibbsSource.SourceForms.FullUnitaryTransport"
+  ],
+  "Qatlib.Concepts.Dynamics.Thermal.GibbsSource.SourceForms.SourceFrequencyKernel": [
+    "Qatlib.Concepts.Dynamics.Thermal.GibbsSource.SourceForms.FrequencyPushforward"
+  ],
+  "Qatlib.Concepts.Dynamics.Thermal.GibbsSource.SpectralGeom.ApproximateEnergyBandLeakage": [
+    "Qatlib.Concepts.Dynamics.Thermal.GibbsSource.SpectralGeom.EnergyBandLeakage"
+  ],
+  "Qatlib.Concepts.Dynamics.Thermal.GibbsSource.SpectralGeom.BlockResidualLeakage": [
+    "Qatlib.Concepts.Dynamics.Thermal.GibbsSource.SpectralGeom.ApproximateEnergyBandLeakage",
+    "Qatlib.Concepts.Dynamics.Thermal.GibbsSource.SpectralGeom.LowSpectralTraceLeakage"
+  ],
+  "Qatlib.Concepts.Dynamics.Thermal.GibbsSource.SpectralGeom.BlockSpectralCertification": [
+    "Qatlib.Concepts.Dynamics.Thermal.GibbsSource.SpectralGeom.BlockResidualLeakage",
+    "Qatlib.Concepts.Dynamics.Thermal.GibbsSource.SpectralGeom.SourceNonzero"
+  ],
+  "Qatlib.Concepts.Dynamics.Thermal.GibbsSource.SpectralGeom.EnergyBandLeakage": [
+    "Qatlib.Concepts.Dynamics.Thermal.GibbsSource.SpectralGeom.PhysicalCkgSpectralGap",
+    "Qatlib.Concepts.Dynamics.Thermal.GibbsSource.SourceForms.PhysicalCoordinates",
+    "Qatlib.Concepts.Dynamics.Thermal.GibbsSource.SourceForms.FullSpaceGapProjection"
+  ],
+  "Qatlib.Concepts.Dynamics.Thermal.GibbsSource.SpectralGeom.LowSpectralBandLeakage": [
+    "Qatlib.Concepts.Dynamics.Thermal.GibbsSource.SpectralGeom.EnergyBandLeakage",
+    "Qatlib.Concepts.Dynamics.Thermal.GibbsSource.SpectralGeom.SourceGapCoercivity"
+  ],
+  "Qatlib.Concepts.Dynamics.Thermal.GibbsSource.SpectralGeom.LowSpectralTraceLeakage": [
+    "Qatlib.Concepts.Dynamics.Thermal.GibbsSource.SpectralGeom.LowSpectralBandLeakage"
+  ],
+  "Qatlib.Concepts.Dynamics.Thermal.GibbsSource.SpectralGeom.ParentSuperoperator": [
+    "Qatlib.Concepts.Dynamics.Thermal.GibbsSource.CkgBounds.CKGWeight"
+  ],
+  "Qatlib.Concepts.Dynamics.Thermal.GibbsSource.SpectralGeom.PhysicalCkgSpectralGap": [
+    "Qatlib.Concepts.Dynamics.Thermal.GibbsSource.SpectralGeom.ParentSuperoperator",
+    "Qatlib.Concepts.Dynamics.Thermal.GibbsSource.FormAlgebra.ParentGap"
+  ],
+  "Qatlib.Concepts.Dynamics.Thermal.GibbsSource.SpectralGeom.SourceGapCoercivity": [
+    "Qatlib.Concepts.Dynamics.Thermal.GibbsSource.SpectralGeom.SourcePositiveGap"
+  ],
+  "Qatlib.Concepts.Dynamics.Thermal.GibbsSource.SpectralGeom.SourceNonzero": [
+    "Qatlib.Concepts.Dynamics.Thermal.GibbsSource.SpectralGeom.SourcePositiveGap"
+  ],
+  "Qatlib.Concepts.Dynamics.Thermal.GibbsSource.SpectralGeom.SourcePositiveGap": [
+    "Qatlib.Concepts.Dynamics.Thermal.GibbsSource.SpectralGeom.PhysicalCkgSpectralGap"
+  ],
+  "Qatlib.Concepts.Dynamics.Thermal.GibbsSource.TraceBounds.CenteredTrial": [
+    "Qatlib.Concepts.Dynamics.Thermal.GibbsSource.TraceBounds.GradientTrace"
+  ],
+  "Qatlib.Concepts.Dynamics.Thermal.GibbsSource.TraceBounds.GaussianGain": [
+    "Qatlib.Concepts.Dynamics.Thermal.GibbsSource.SpectralGeom.LowSpectralTraceLeakage",
+    "Qatlib.Concepts.Dynamics.Thermal.GibbsSource.SourceForms.PhysicalCoordinates"
+  ],
+  "Qatlib.Concepts.Dynamics.Thermal.GibbsSource.TraceBounds.GradientTrace": [
+    "Qatlib.Concepts.Dynamics.Thermal.GibbsSource.TraceBounds.GaussianGain",
+    "Qatlib.Concepts.Dynamics.Thermal.GibbsSource.SpectralGeom.BlockSpectralCertification"
+  ],
+  "Qatlib.Concepts.Dynamics.Thermal.GibbsSource.TraceBounds.ProbabilityClock": [
+    "Qatlib.Concepts.Dynamics.Thermal.GibbsSource.TraceBounds.CenteredTrial"
+  ],
+  "Qatlib.Concepts.Dynamics.Thermal.QuantumGibbs.FormAlgebra.ParentBridge": [
+    "Qatlib.Concepts.Dynamics.Thermal.QuantumGibbs.FormAlgebra.ParentWeight"
+  ],
+  "Qatlib.Concepts.Dynamics.Thermal.QuantumGibbs.FormAlgebra.ParentWeight": [
+    "Qatlib.Foundations.Discrete.Spectra.DirichletForm.KmsDirichlet.KmsInnerProduct"
+  ],
+  "Qatlib.Foundations.Discrete.Spectra.DirichletForm.KmsDirichlet.Basic": [
+    "Qatlib.Foundations.Discrete.Spectra.DirichletForm.KmsDirichlet.KmsInnerProduct"
+  ],
+  "Qatlib.Foundations.Discrete.Spectra.DirichletForm.KmsDirichlet.KmsInnerProduct": [
+    "Qatlib.Foundations.Information.States.PureStateMath.MixedState",
+    "Qatlib.Foundations.Information.States.PureStateMath.BornBridge.RepresentationBridge"
+  ],
+  "Qatlib.Foundations.Information.Instruments.InstrumentCore.Measurement.Basic": [
+    "Qatlib.Foundations.Information.States.PureStateMath.Tensor"
+  ],
+  "Qatlib.Foundations.Information.Instruments.InstrumentCore.ProjectiveMeasurement": [
+    "Qatlib.Foundations.Information.Instruments.InstrumentCore.Measurement.Basic"
+  ],
+  "Qatlib.Foundations.Information.States.PureStateMath.BornBridge.BornDistribution": [
+    "Qatlib.Foundations.Information.Statistics.BornMetrics.EventProbability",
+    "Qatlib.Foundations.Information.States.PureStateMath.Qubit"
+  ],
+  "Qatlib.Foundations.Information.States.PureStateMath.BornBridge.RepresentationBridge": [
+    "Qatlib.Foundations.Information.States.PureStateMath.Qubit",
+    "Qatlib.Foundations.Information.States.PureStateMath.Tensor",
+    "Qatlib.Foundations.Information.States.PureStateMath.Reflection.ReflectionLaws",
+    "Qatlib.Foundations.Information.States.PureStateMath.BornBridge.BornDistribution",
+    "Qatlib.Foundations.Information.States.PureStateMath.MixedState"
+  ],
+  "Qatlib.Foundations.Information.States.PureStateMath.MixedState": [
+    "Qatlib.Foundations.Information.States.PureStateMath.Qubit"
+  ],
+  "Qatlib.Foundations.Information.States.PureStateMath.Qubit": [],
+  "Qatlib.Foundations.Information.States.PureStateMath.Reflection.Basic": [
+    "Qatlib.Foundations.Information.States.PureStateMath.Qubit"
+  ],
+  "Qatlib.Foundations.Information.States.PureStateMath.Reflection.ReflectionLaws": [
+    "Qatlib.Foundations.Information.Instruments.InstrumentCore.ProjectiveMeasurement",
+    "Qatlib.Foundations.Information.States.PureStateMath.Reflection.Basic"
+  ],
+  "Qatlib.Foundations.Information.States.PureStateMath.Tensor": [
+    "Qatlib.Foundations.Information.States.PureStateMath.Qubit"
+  ],
+  "Qatlib.Foundations.Information.Statistics.BornMetrics.EventProbability": [
+    "Qatlib.Foundations.Information.States.PureStateMath.Qubit"
+  ],
+  "Qatlib.Foundations.Operator.Spectrum.SpectralForms.CauchyKernel.FullSpaceCauchy": [],
+  "Qatlib.Papers.GibbsSampl26.FiniteModels.CollisionGram.BalancedTables": [
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelCollisionCoefficientData"
+  ],
+  "Qatlib.Papers.GibbsSampl26.FiniteModels.CollisionGram.OperatorRow0": [
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.CollisionGram.BalancedTables"
+  ],
+  "Qatlib.Papers.GibbsSampl26.FiniteModels.CollisionGram.OperatorRow1": [
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.CollisionGram.BalancedTables"
+  ],
+  "Qatlib.Papers.GibbsSampl26.FiniteModels.CollisionGram.OperatorRow2": [
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.CollisionGram.BalancedTables"
+  ],
+  "Qatlib.Papers.GibbsSampl26.FiniteModels.CollisionGram.OperatorRow3": [
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.CollisionGram.BalancedTables"
+  ],
+  "Qatlib.Papers.GibbsSampl26.FiniteModels.CollisionGram.OperatorTail0": [
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.CollisionGram.BalancedTables"
+  ],
+  "Qatlib.Papers.GibbsSampl26.FiniteModels.CollisionGram.OperatorTail1": [
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.CollisionGram.BalancedTables"
+  ],
+  "Qatlib.Papers.GibbsSampl26.FiniteModels.CollisionGram.OperatorTail2": [
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.CollisionGram.BalancedTables"
+  ],
+  "Qatlib.Papers.GibbsSampl26.FiniteModels.CollisionGram.Population": [
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.CollisionGram.BalancedTables"
+  ],
+  "Qatlib.Papers.GibbsSampl26.FiniteModels.ExchangeCellFrame": [
+    "Qatlib.Concepts.Dynamics.Thermal.GibbsSource.SourceForms.FullPauliCoordinates",
+    "Qatlib.Concepts.Dynamics.Thermal.GibbsSource.SourceForms.NormalizedPauli",
+    "Qatlib.Concepts.Dynamics.Thermal.GibbsSource.SourceForms.FullPhysicalSource"
+  ],
+  "Qatlib.Papers.GibbsSampl26.FiniteModels.HighCollGram.BalancedTables": [
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelHighCollisionCoefficientData"
+  ],
+  "Qatlib.Papers.GibbsSampl26.FiniteModels.HighCollGram.OperatorEntry13": [
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.HighCollGram.BalancedTables"
+  ],
+  "Qatlib.Papers.GibbsSampl26.FiniteModels.HighCollGram.OperatorEntry31": [
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.HighCollGram.BalancedTables"
+  ],
+  "Qatlib.Papers.GibbsSampl26.FiniteModels.HighCollGram.OperatorRow0": [
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.HighCollGram.BalancedTables"
+  ],
+  "Qatlib.Papers.GibbsSampl26.FiniteModels.HighCollGram.OperatorRow1": [
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.HighCollGram.BalancedTables"
+  ],
+  "Qatlib.Papers.GibbsSampl26.FiniteModels.HighCollGram.OperatorRow2": [
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.HighCollGram.BalancedTables"
+  ],
+  "Qatlib.Papers.GibbsSampl26.FiniteModels.HighCollGram.OperatorRow3": [
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.HighCollGram.BalancedTables",
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.HighCollGram.OperatorEntry31"
+  ],
+  "Qatlib.Papers.GibbsSampl26.FiniteModels.HighCollGram.OperatorTail0": [
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.HighCollGram.BalancedTables"
+  ],
+  "Qatlib.Papers.GibbsSampl26.FiniteModels.HighCollGram.OperatorTail1": [
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.HighCollGram.BalancedTables",
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.HighCollGram.OperatorEntry13"
+  ],
+  "Qatlib.Papers.GibbsSampl26.FiniteModels.HighCollGram.OperatorTail2": [
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.HighCollGram.BalancedTables"
+  ],
+  "Qatlib.Papers.GibbsSampl26.FiniteModels.HighCollGram.Population": [
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.HighCollGram.BalancedTables"
+  ],
+  "Qatlib.Papers.GibbsSampl26.FiniteModels.Order120HiGram.BalancedTables": [
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelOrder120HighCoefficientData"
+  ],
+  "Qatlib.Papers.GibbsSampl26.FiniteModels.Order120HiGram.OperatorRow0": [
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.Order120HiGram.BalancedTables"
+  ],
+  "Qatlib.Papers.GibbsSampl26.FiniteModels.Order120HiGram.OperatorRow1": [
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.Order120HiGram.BalancedTables"
+  ],
+  "Qatlib.Papers.GibbsSampl26.FiniteModels.Order120HiGram.OperatorRow2": [
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.Order120HiGram.BalancedTables"
+  ],
+  "Qatlib.Papers.GibbsSampl26.FiniteModels.Order120HiGram.OperatorRow3": [
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.Order120HiGram.BalancedTables"
+  ],
+  "Qatlib.Papers.GibbsSampl26.FiniteModels.Order120HiGram.OperatorTail0": [
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.Order120HiGram.BalancedTables"
+  ],
+  "Qatlib.Papers.GibbsSampl26.FiniteModels.Order120HiGram.OperatorTail1": [
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.Order120HiGram.BalancedTables"
+  ],
+  "Qatlib.Papers.GibbsSampl26.FiniteModels.Order120HiGram.OperatorTail2": [
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.Order120HiGram.BalancedTables"
+  ],
+  "Qatlib.Papers.GibbsSampl26.FiniteModels.Order120HiGram.Population": [
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.Order120HiGram.BalancedTables"
+  ],
+  "Qatlib.Papers.GibbsSampl26.FiniteModels.Order120LowGram.BalancedTables": [
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelOrder120LowCoefficientData"
+  ],
+  "Qatlib.Papers.GibbsSampl26.FiniteModels.Order120LowGram.OperatorRow0": [
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.Order120LowGram.BalancedTables"
+  ],
+  "Qatlib.Papers.GibbsSampl26.FiniteModels.Order120LowGram.OperatorRow1": [
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.Order120LowGram.BalancedTables"
+  ],
+  "Qatlib.Papers.GibbsSampl26.FiniteModels.Order120LowGram.OperatorRow2": [
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.Order120LowGram.BalancedTables"
+  ],
+  "Qatlib.Papers.GibbsSampl26.FiniteModels.Order120LowGram.OperatorRow3": [
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.Order120LowGram.BalancedTables"
+  ],
+  "Qatlib.Papers.GibbsSampl26.FiniteModels.Order120LowGram.OperatorTail0": [
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.Order120LowGram.BalancedTables"
+  ],
+  "Qatlib.Papers.GibbsSampl26.FiniteModels.Order120LowGram.OperatorTail1": [
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.Order120LowGram.BalancedTables"
+  ],
+  "Qatlib.Papers.GibbsSampl26.FiniteModels.Order120LowGram.OperatorTail2": [
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.Order120LowGram.BalancedTables"
+  ],
+  "Qatlib.Papers.GibbsSampl26.FiniteModels.Order120LowGram.Population": [
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.Order120LowGram.BalancedTables"
+  ],
+  "Qatlib.Papers.GibbsSampl26.FiniteModels.Order201HiGram.BalancedTables": [
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelOrder201HighCoefficientData"
+  ],
+  "Qatlib.Papers.GibbsSampl26.FiniteModels.Order201HiGram.OperatorRow0": [
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.Order201HiGram.BalancedTables"
+  ],
+  "Qatlib.Papers.GibbsSampl26.FiniteModels.Order201HiGram.OperatorRow1": [
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.Order201HiGram.BalancedTables"
+  ],
+  "Qatlib.Papers.GibbsSampl26.FiniteModels.Order201HiGram.OperatorRow2": [
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.Order201HiGram.BalancedTables"
+  ],
+  "Qatlib.Papers.GibbsSampl26.FiniteModels.Order201HiGram.OperatorRow3": [
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.Order201HiGram.BalancedTables"
+  ],
+  "Qatlib.Papers.GibbsSampl26.FiniteModels.Order201HiGram.OperatorTail0": [
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.Order201HiGram.BalancedTables"
+  ],
+  "Qatlib.Papers.GibbsSampl26.FiniteModels.Order201HiGram.OperatorTail1": [
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.Order201HiGram.BalancedTables"
+  ],
+  "Qatlib.Papers.GibbsSampl26.FiniteModels.Order201HiGram.OperatorTail2": [
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.Order201HiGram.BalancedTables"
+  ],
+  "Qatlib.Papers.GibbsSampl26.FiniteModels.Order201HiGram.Population": [
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.Order201HiGram.BalancedTables"
+  ],
+  "Qatlib.Papers.GibbsSampl26.FiniteModels.Order201LowGram.BalancedTables": [
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelOrder201LowCoefficientData"
+  ],
+  "Qatlib.Papers.GibbsSampl26.FiniteModels.Order201LowGram.OperatorRow0": [
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.Order201LowGram.BalancedTables"
+  ],
+  "Qatlib.Papers.GibbsSampl26.FiniteModels.Order201LowGram.OperatorRow1": [
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.Order201LowGram.BalancedTables"
+  ],
+  "Qatlib.Papers.GibbsSampl26.FiniteModels.Order201LowGram.OperatorRow2": [
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.Order201LowGram.BalancedTables"
+  ],
+  "Qatlib.Papers.GibbsSampl26.FiniteModels.Order201LowGram.OperatorRow3": [
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.Order201LowGram.BalancedTables"
+  ],
+  "Qatlib.Papers.GibbsSampl26.FiniteModels.Order201LowGram.OperatorTail0": [
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.Order201LowGram.BalancedTables"
+  ],
+  "Qatlib.Papers.GibbsSampl26.FiniteModels.Order201LowGram.OperatorTail1": [
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.Order201LowGram.BalancedTables"
+  ],
+  "Qatlib.Papers.GibbsSampl26.FiniteModels.Order201LowGram.OperatorTail2": [
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.Order201LowGram.BalancedTables"
+  ],
+  "Qatlib.Papers.GibbsSampl26.FiniteModels.Order201LowGram.Population": [
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.Order201LowGram.BalancedTables"
+  ],
+  "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelBernsteinBridge": [
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelClockInvariantForm",
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelCompactDomain"
+  ],
+  "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelBernsteinElevation": [
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelCollisionFace"
+  ],
+  "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelBernsteinFirstElevation": [
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelBernsteinElevation"
+  ],
+  "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelCellMatrices": [
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ExchangeCellFrame"
+  ],
+  "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelClockInvariantForm": [
+    "Qatlib.Concepts.Dynamics.Thermal.GibbsSource.SourceForms.PhaseAlgebra",
+    "Qatlib.Concepts.Dynamics.Thermal.GibbsSource.SourceForms.FullUnitaryTransport",
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelClusterColumns"
+  ],
+  "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelClockRayleighAttainment": [
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelPopulationRayleigh"
+  ],
+  "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelClockRayleighGap": [
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelClockInvariantForm",
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelTraceCap",
+    "Qatlib.Concepts.Dynamics.Thermal.GibbsSource.SourceForms.FullSpaceRayleighMinimum",
+    "Qatlib.Concepts.Dynamics.Thermal.GibbsSource.SpectralGeom.ParentSuperoperator"
+  ],
+  "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelClusterColumns": [
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelWordDual",
+    "Qatlib.Concepts.Dynamics.Thermal.GibbsSource.SourceForms.LocalPauliNormalization"
+  ],
+  "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelCollisionBalancedGram": [
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.CollisionGram.Population",
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.CollisionGram.OperatorRow0",
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.CollisionGram.OperatorTail0",
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.CollisionGram.OperatorRow1",
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.CollisionGram.OperatorTail1",
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.CollisionGram.OperatorRow2",
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.CollisionGram.OperatorTail2",
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.CollisionGram.OperatorRow3"
+  ],
+  "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelCollisionCertificates": [
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelGramCertificate"
+  ],
+  "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelCollisionCoefficientData": [
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelCollisionCertificates",
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelGramCertificateCorner"
+  ],
+  "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelCollisionCoefficientTables": [
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelCollisionCoefficientData",
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelCollisionGramRow00",
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelCollisionGramRow01",
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelCollisionGramRow02",
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelCollisionGramRow03",
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelCollisionGramRow04",
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelCollisionGramRow05",
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelCollisionGramRow06",
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelCollisionGramRow07",
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelCollisionGramRow08",
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelCollisionGramRow09",
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelCollisionGramRow10",
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelCollisionGramRow11",
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelCollisionGramRow12",
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelCollisionGramRow13",
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelCollisionGramRow14"
+  ],
+  "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelCollisionFace": [
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelCollisionSourceTables",
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelCornerForm",
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelClockInvariantForm",
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelCompactDomain",
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelBernsteinBridge"
+  ],
+  "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelCollisionGap": [
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelClockRayleighGap",
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelPopulationMetricBound",
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelCollisionPopulationBounds",
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelClockRayleighAttainment",
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelPermutations",
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelCollisionFace",
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelHighCollisionFace"
+  ],
+  "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelCollisionGramRow00": [
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelCollisionBalancedGram"
+  ],
+  "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelCollisionGramRow01": [
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelCollisionBalancedGram"
+  ],
+  "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelCollisionGramRow02": [
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelCollisionBalancedGram"
+  ],
+  "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelCollisionGramRow03": [
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelCollisionBalancedGram"
+  ],
+  "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelCollisionGramRow04": [
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelCollisionBalancedGram"
+  ],
+  "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelCollisionGramRow05": [
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelCollisionBalancedGram"
+  ],
+  "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelCollisionGramRow06": [
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelCollisionBalancedGram"
+  ],
+  "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelCollisionGramRow07": [
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelCollisionBalancedGram"
+  ],
+  "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelCollisionGramRow08": [
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelCollisionBalancedGram"
+  ],
+  "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelCollisionGramRow09": [
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelCollisionBalancedGram"
+  ],
+  "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelCollisionGramRow10": [
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelCollisionBalancedGram"
+  ],
+  "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelCollisionGramRow11": [
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelCollisionBalancedGram"
+  ],
+  "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelCollisionGramRow12": [
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelCollisionBalancedGram"
+  ],
+  "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelCollisionGramRow13": [
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelCollisionBalancedGram"
+  ],
+  "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelCollisionGramRow14": [
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelCollisionBalancedGram"
+  ],
+  "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelCollisionPopulationBounds": [
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelCollisionFace",
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelHighCollisionFace"
+  ],
+  "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelCollisionSourceTables": [
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelCollisionCoefficientTables",
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelCoordinateMetric"
+  ],
+  "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelCompactDomain": [
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelClusterColumns"
+  ],
+  "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelCoordinateMetric": [
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelCornerFastChart",
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelBernsteinBridge"
+  ],
+  "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelCornerFastChart": [
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelGramCertificateCorner",
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelClockInvariantForm"
+  ],
+  "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelCornerForm": [
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelCoordinateMetric"
+  ],
+  "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelFullCubePopulation": [
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelClockInvariantForm",
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelFullCubeSource",
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelCompactDomain",
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelPermutations"
+  ],
+  "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelFullCubeSource": [
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelCompactDomain",
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelClockInvariantForm"
+  ],
+  "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelGramCertificate": [],
+  "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelGramCertificateCorner": [
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelGramCertificate",
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelCellMatrices",
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelClusterColumns"
+  ],
+  "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelHighCollisionBalancedGram": [
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.HighCollGram.Population",
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.HighCollGram.OperatorRow0",
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.HighCollGram.OperatorTail0",
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.HighCollGram.OperatorRow1",
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.HighCollGram.OperatorTail1",
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.HighCollGram.OperatorRow2",
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.HighCollGram.OperatorTail2",
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.HighCollGram.OperatorRow3"
+  ],
+  "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelHighCollisionCertificates": [
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelGramCertificate"
+  ],
+  "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelHighCollisionCoefficientData": [
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelHighCollisionCertificates",
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelGramCertificateCorner"
+  ],
+  "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelHighCollisionCoefficientTables": [
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelHighCollisionCoefficientData",
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelHighCollisionGramRow00",
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelHighCollisionGramRow01",
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelHighCollisionGramRow02",
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelHighCollisionGramRow03",
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelHighCollisionGramRow04",
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelHighCollisionGramRow05",
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelHighCollisionGramRow06",
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelHighCollisionGramRow07",
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelHighCollisionGramRow08",
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelHighCollisionGramRow09",
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelHighCollisionGramRow10",
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelHighCollisionGramRow11",
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelHighCollisionGramRow12",
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelHighCollisionGramRow13",
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelHighCollisionGramRow14"
+  ],
+  "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelHighCollisionFace": [
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelHighCollisionSourceTables",
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelHighCollisionCoefficientTables",
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelBernsteinElevation",
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelCornerForm",
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelClockInvariantForm",
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelCompactDomain",
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelBernsteinBridge"
+  ],
+  "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelHighCollisionGramRow00": [
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelHighCollisionBalancedGram"
+  ],
+  "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelHighCollisionGramRow01": [
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelHighCollisionBalancedGram"
+  ],
+  "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelHighCollisionGramRow02": [
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelHighCollisionBalancedGram"
+  ],
+  "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelHighCollisionGramRow03": [
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelHighCollisionBalancedGram"
+  ],
+  "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelHighCollisionGramRow04": [
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelHighCollisionBalancedGram"
+  ],
+  "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelHighCollisionGramRow05": [
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelHighCollisionBalancedGram"
+  ],
+  "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelHighCollisionGramRow06": [
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelHighCollisionBalancedGram"
+  ],
+  "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelHighCollisionGramRow07": [
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelHighCollisionBalancedGram"
+  ],
+  "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelHighCollisionGramRow08": [
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelHighCollisionBalancedGram"
+  ],
+  "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelHighCollisionGramRow09": [
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelHighCollisionBalancedGram"
+  ],
+  "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelHighCollisionGramRow10": [
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelHighCollisionBalancedGram"
+  ],
+  "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelHighCollisionGramRow11": [
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelHighCollisionBalancedGram"
+  ],
+  "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelHighCollisionGramRow12": [
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelHighCollisionBalancedGram"
+  ],
+  "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelHighCollisionGramRow13": [
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelHighCollisionBalancedGram"
+  ],
+  "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelHighCollisionGramRow14": [
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelHighCollisionBalancedGram"
+  ],
+  "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelHighCollisionSourceTables": [
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelHighCollisionCoefficientData",
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelCollisionSourceTables"
+  ],
+  "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelOrder120Gap": [
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelOrder120LowFace",
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelOrder120HighFace",
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelOrder120PopulationBounds",
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelPopulationMetricBound",
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelPopulationTraceComparison"
+  ],
+  "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelOrder120HighBalancedGram": [
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.Order120HiGram.Population",
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.Order120HiGram.OperatorRow0",
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.Order120HiGram.OperatorTail0",
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.Order120HiGram.OperatorRow1",
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.Order120HiGram.OperatorTail1",
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.Order120HiGram.OperatorRow2",
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.Order120HiGram.OperatorTail2",
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.Order120HiGram.OperatorRow3"
+  ],
+  "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelOrder120HighCertificates": [
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelGramCertificate",
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelOrder120LowCertificates"
+  ],
+  "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelOrder120HighCoefficientData": [
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelOrder120HighCertificates",
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelGramCertificateCorner"
+  ],
+  "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelOrder120HighCoefficientTables": [
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelOrder120HighCoefficientData",
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelOrder120HighGramRow00",
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelOrder120HighGramRow01",
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelOrder120HighGramRow02",
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelOrder120HighGramRow03",
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelOrder120HighGramRow04",
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelOrder120HighGramRow05",
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelOrder120HighGramRow06",
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelOrder120HighGramRow07",
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelOrder120HighGramRow08",
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelOrder120HighGramRow09",
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelOrder120HighGramRow10",
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelOrder120HighGramRow11",
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelOrder120HighGramRow12",
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelOrder120HighGramRow13",
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelOrder120HighGramRow14"
+  ],
+  "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelOrder120HighFace": [
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelOrder120HighSourceTables",
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelOrder120HighCoefficientTables"
+  ],
+  "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelOrder120HighGramRow00": [
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelOrder120HighBalancedGram"
+  ],
+  "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelOrder120HighGramRow01": [
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelOrder120HighBalancedGram"
+  ],
+  "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelOrder120HighGramRow02": [
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelOrder120HighBalancedGram"
+  ],
+  "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelOrder120HighGramRow03": [
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelOrder120HighBalancedGram"
+  ],
+  "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelOrder120HighGramRow04": [
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelOrder120HighBalancedGram"
+  ],
+  "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelOrder120HighGramRow05": [
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelOrder120HighBalancedGram"
+  ],
+  "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelOrder120HighGramRow06": [
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelOrder120HighBalancedGram"
+  ],
+  "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelOrder120HighGramRow07": [
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelOrder120HighBalancedGram"
+  ],
+  "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelOrder120HighGramRow08": [
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelOrder120HighBalancedGram"
+  ],
+  "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelOrder120HighGramRow09": [
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelOrder120HighBalancedGram"
+  ],
+  "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelOrder120HighGramRow10": [
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelOrder120HighBalancedGram"
+  ],
+  "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelOrder120HighGramRow11": [
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelOrder120HighBalancedGram"
+  ],
+  "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelOrder120HighGramRow12": [
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelOrder120HighBalancedGram"
+  ],
+  "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelOrder120HighGramRow13": [
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelOrder120HighBalancedGram"
+  ],
+  "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelOrder120HighGramRow14": [
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelOrder120HighBalancedGram"
+  ],
+  "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelOrder120HighSourceTables": [
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelOrder120HighCoefficientData",
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelOrderCoordinates",
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelHighCollisionFace"
+  ],
+  "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelOrder120LowBalancedGram": [
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.Order120LowGram.Population",
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.Order120LowGram.OperatorRow0",
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.Order120LowGram.OperatorTail0",
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.Order120LowGram.OperatorRow1",
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.Order120LowGram.OperatorTail1",
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.Order120LowGram.OperatorRow2",
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.Order120LowGram.OperatorTail2",
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.Order120LowGram.OperatorRow3"
+  ],
+  "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelOrder120LowCertificates": [
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelGramCertificate"
+  ],
+  "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelOrder120LowCoefficientData": [
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelOrder120LowCertificates",
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelGramCertificateCorner"
+  ],
+  "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelOrder120LowCoefficientTables": [
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelOrder120LowCoefficientData",
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelOrder120LowGramRow00",
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelOrder120LowGramRow01",
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelOrder120LowGramRow02",
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelOrder120LowGramRow03",
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelOrder120LowGramRow04",
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelOrder120LowGramRow05",
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelOrder120LowGramRow06",
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelOrder120LowGramRow07",
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelOrder120LowGramRow08",
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelOrder120LowGramRow09",
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelOrder120LowGramRow10",
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelOrder120LowGramRow11",
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelOrder120LowGramRow12",
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelOrder120LowGramRow13",
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelOrder120LowGramRow14"
+  ],
+  "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelOrder120LowFace": [
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelOrder120LowSourceTables",
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelOrder120LowCoefficientTables",
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelBernsteinFirstElevation"
+  ],
+  "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelOrder120LowGramRow00": [
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelOrder120LowBalancedGram"
+  ],
+  "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelOrder120LowGramRow01": [
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelOrder120LowBalancedGram"
+  ],
+  "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelOrder120LowGramRow02": [
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelOrder120LowBalancedGram"
+  ],
+  "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelOrder120LowGramRow03": [
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelOrder120LowBalancedGram"
+  ],
+  "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelOrder120LowGramRow04": [
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelOrder120LowBalancedGram"
+  ],
+  "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelOrder120LowGramRow05": [
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelOrder120LowBalancedGram"
+  ],
+  "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelOrder120LowGramRow06": [
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelOrder120LowBalancedGram"
+  ],
+  "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelOrder120LowGramRow07": [
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelOrder120LowBalancedGram"
+  ],
+  "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelOrder120LowGramRow08": [
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelOrder120LowBalancedGram"
+  ],
+  "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelOrder120LowGramRow09": [
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelOrder120LowBalancedGram"
+  ],
+  "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelOrder120LowGramRow10": [
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelOrder120LowBalancedGram"
+  ],
+  "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelOrder120LowGramRow11": [
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelOrder120LowBalancedGram"
+  ],
+  "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelOrder120LowGramRow12": [
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelOrder120LowBalancedGram"
+  ],
+  "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelOrder120LowGramRow13": [
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelOrder120LowBalancedGram"
+  ],
+  "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelOrder120LowGramRow14": [
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelOrder120LowBalancedGram"
+  ],
+  "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelOrder120LowSourceTables": [
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelOrder120LowCoefficientData",
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelOrderCoordinates",
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelCollisionFace"
+  ],
+  "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelOrder120PopulationBounds": [
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelOrder120LowFace",
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelOrder120HighFace",
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelCollisionPopulationBounds"
+  ],
+  "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelOrder201Gap": [
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelOrder201LowFace",
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelOrder201HighFace",
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelOrder201PopulationBounds",
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelOrder201MetricBound",
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelPopulationTraceComparison"
+  ],
+  "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelOrder201HighBalancedGram": [
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.Order201HiGram.Population",
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.Order201HiGram.OperatorRow0",
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.Order201HiGram.OperatorTail0",
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.Order201HiGram.OperatorRow1",
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.Order201HiGram.OperatorTail1",
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.Order201HiGram.OperatorRow2",
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.Order201HiGram.OperatorTail2",
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.Order201HiGram.OperatorRow3"
+  ],
+  "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelOrder201HighCertificates": [
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelGramCertificate",
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelOrder201LowCertificates"
+  ],
+  "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelOrder201HighCoefficientData": [
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelOrder201HighCertificates",
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelGramCertificateCorner"
+  ],
+  "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelOrder201HighCoefficientTables": [
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelOrder201HighCoefficientData",
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelOrder201HighGramRow00",
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelOrder201HighGramRow01",
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelOrder201HighGramRow02",
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelOrder201HighGramRow03",
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelOrder201HighGramRow04",
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelOrder201HighGramRow05",
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelOrder201HighGramRow06",
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelOrder201HighGramRow07",
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelOrder201HighGramRow08",
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelOrder201HighGramRow09",
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelOrder201HighGramRow10",
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelOrder201HighGramRow11",
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelOrder201HighGramRow12",
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelOrder201HighGramRow13",
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelOrder201HighGramRow14"
+  ],
+  "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelOrder201HighFace": [
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelOrder201HighSourceTables",
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelOrder201HighCoefficientTables"
+  ],
+  "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelOrder201HighGramRow00": [
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelOrder201HighBalancedGram"
+  ],
+  "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelOrder201HighGramRow01": [
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelOrder201HighBalancedGram"
+  ],
+  "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelOrder201HighGramRow02": [
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelOrder201HighBalancedGram"
+  ],
+  "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelOrder201HighGramRow03": [
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelOrder201HighBalancedGram"
+  ],
+  "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelOrder201HighGramRow04": [
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelOrder201HighBalancedGram"
+  ],
+  "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelOrder201HighGramRow05": [
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelOrder201HighBalancedGram"
+  ],
+  "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelOrder201HighGramRow06": [
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelOrder201HighBalancedGram"
+  ],
+  "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelOrder201HighGramRow07": [
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelOrder201HighBalancedGram"
+  ],
+  "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelOrder201HighGramRow08": [
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelOrder201HighBalancedGram"
+  ],
+  "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelOrder201HighGramRow09": [
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelOrder201HighBalancedGram"
+  ],
+  "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelOrder201HighGramRow10": [
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelOrder201HighBalancedGram"
+  ],
+  "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelOrder201HighGramRow11": [
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelOrder201HighBalancedGram"
+  ],
+  "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelOrder201HighGramRow12": [
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelOrder201HighBalancedGram"
+  ],
+  "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelOrder201HighGramRow13": [
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelOrder201HighBalancedGram"
+  ],
+  "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelOrder201HighGramRow14": [
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelOrder201HighBalancedGram"
+  ],
+  "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelOrder201HighSourceTables": [
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelOrder201HighCoefficientData",
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelOrderCoordinates",
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelHighCollisionFace"
+  ],
+  "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelOrder201LowBalancedGram": [
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.Order201LowGram.Population",
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.Order201LowGram.OperatorRow0",
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.Order201LowGram.OperatorTail0",
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.Order201LowGram.OperatorRow1",
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.Order201LowGram.OperatorTail1",
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.Order201LowGram.OperatorRow2",
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.Order201LowGram.OperatorTail2",
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.Order201LowGram.OperatorRow3"
+  ],
+  "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelOrder201LowCertificates": [
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelGramCertificate"
+  ],
+  "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelOrder201LowCoefficientData": [
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelOrder201LowCertificates",
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelGramCertificateCorner"
+  ],
+  "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelOrder201LowCoefficientTables": [
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelOrder201LowCoefficientData",
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelOrder201LowGramRow00",
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelOrder201LowGramRow01",
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelOrder201LowGramRow02",
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelOrder201LowGramRow03",
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelOrder201LowGramRow04",
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelOrder201LowGramRow05",
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelOrder201LowGramRow06",
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelOrder201LowGramRow07",
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelOrder201LowGramRow08",
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelOrder201LowGramRow09",
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelOrder201LowGramRow10",
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelOrder201LowGramRow11",
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelOrder201LowGramRow12",
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelOrder201LowGramRow13",
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelOrder201LowGramRow14"
+  ],
+  "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelOrder201LowFace": [
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelOrder201LowSourceTables",
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelOrder201LowCoefficientTables"
+  ],
+  "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelOrder201LowGramRow00": [
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelOrder201LowBalancedGram"
+  ],
+  "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelOrder201LowGramRow01": [
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelOrder201LowBalancedGram"
+  ],
+  "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelOrder201LowGramRow02": [
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelOrder201LowBalancedGram"
+  ],
+  "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelOrder201LowGramRow03": [
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelOrder201LowBalancedGram"
+  ],
+  "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelOrder201LowGramRow04": [
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelOrder201LowBalancedGram"
+  ],
+  "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelOrder201LowGramRow05": [
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelOrder201LowBalancedGram"
+  ],
+  "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelOrder201LowGramRow06": [
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelOrder201LowBalancedGram"
+  ],
+  "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelOrder201LowGramRow07": [
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelOrder201LowBalancedGram"
+  ],
+  "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelOrder201LowGramRow08": [
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelOrder201LowBalancedGram"
+  ],
+  "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelOrder201LowGramRow09": [
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelOrder201LowBalancedGram"
+  ],
+  "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelOrder201LowGramRow10": [
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelOrder201LowBalancedGram"
+  ],
+  "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelOrder201LowGramRow11": [
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelOrder201LowBalancedGram"
+  ],
+  "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelOrder201LowGramRow12": [
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelOrder201LowBalancedGram"
+  ],
+  "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelOrder201LowGramRow13": [
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelOrder201LowBalancedGram"
+  ],
+  "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelOrder201LowGramRow14": [
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelOrder201LowBalancedGram"
+  ],
+  "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelOrder201LowSourceTables": [
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelOrder201LowCoefficientData",
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelOrderCoordinates",
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelCollisionFace"
+  ],
+  "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelOrder201MetricBound": [
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelPopulationMetricBound",
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelOrderCoordinates"
+  ],
+  "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelOrder201PopulationBounds": [
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelOrder201LowFace",
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelOrder201HighFace",
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelCollisionPopulationBounds"
+  ],
+  "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelOrderCoordinates": [
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelPermutations",
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelCoordinateMetric",
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelCollisionSourceTables"
+  ],
+  "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelPermutations": [
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelClusterColumns"
+  ],
+  "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelPopulationMetricBound": [
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelPopulationRayleigh"
+  ],
+  "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelPopulationRayleigh": [
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelClockRayleighGap"
+  ],
+  "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelPopulationTraceComparison": [
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelCollisionGap"
+  ],
+  "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelTraceCap": [
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelClockInvariantForm",
+    "Qatlib.Concepts.Dynamics.Thermal.GibbsSource.TraceBounds.ProbabilityClock"
+  ],
+  "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelWordDual": [
+    "Qatlib.Papers.GibbsSampl26.FiniteModels.ThreeLevelCellMatrices"
+  ]
+}

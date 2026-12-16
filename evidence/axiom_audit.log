@@ -1,0 +1,3 @@
+=== Running Kernel Environment Soundness & Axiom Audit (scope=full) ===
+SORRY_FREE_OK declarations=423644
+AXIOM_AUDIT_OK modules=14915 declarations=423644 public=316886 private=106758

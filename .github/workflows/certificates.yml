@@ -1,0 +1,100 @@
+name: Certificates
+run-name: ${{ inputs.target }} at ${{ github.sha }} by ${{ github.actor }}
+
+on:
+  workflow_dispatch:
+    inputs:
+      target:
+        description: Select verified references, one attachment, or an explicit Lean build
+        type: choice
+        options:
+          - catalogue
+          - gibbs
+          - mub
+          - arm-9053
+          - arm-p181
+          - tao
+          - gibbs-source
+        required: true
+        default: catalogue
+      shard:
+        description: For arm-p181 only, choose one shard number from 0 to 15
+        type: string
+        required: false
+      confirm:
+        description: Type REBUILD 213 only for the expensive gibbs-source job
+        type: string
+        required: false
+
+permissions:
+  contents: read
+
+concurrency:
+  group: certificates-${{ inputs.target }}-${{ inputs.shard }}
+  cancel-in-progress: false
+
+jobs:
+  certificate:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04
+    timeout-minutes: ${{ inputs.target == 'gibbs-source' && 350 || 35 }}
+    env:
+      TARGET: ${{ inputs.target }}
+      SHARD: ${{ inputs.shard }}
+      REBUILD_CONFIRM: ${{ inputs.confirm }}
+      PYTHONDONTWRITEBYTECODE: "1"
+      LEAN_NUM_THREADS: "2"
+      LEAN_ABORT_ON_PANIC: "1"
+      MATHLIB_NO_CACHE_ON_UPDATE: "1"
+    steps:
+      - name: Validate manual selection before using build resources
+        shell: bash
+        run: |
+          set -euo pipefail
+          case "$TARGET" in
+            catalogue|gibbs|mub|arm-9053|tao) test -z "$SHARD" && test -z "$REBUILD_CONFIRM" || exit 2 ;;
+            arm-p181) [[ "$SHARD" =~ ^([0-9]|1[0-5])$ ]] && test -z "$REBUILD_CONFIRM" || exit 2 ;;
+            gibbs-source) test -z "$SHARD" && test "$REBUILD_CONFIRM" = "REBUILD 213" || exit 2 ;;
+            *) exit 2 ;;
+          esac
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          ref: ${{ github.sha }}
+          persist-credentials: false
+      - name: Check pins and rejection cases
+        run: |
+          test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
+          python3 -B -m unittest discover -s tests -v
+      - name: Collect signed artifacts or upstream references
+        if: inputs.target != 'gibbs-source' && inputs.target != 'tao'
+        shell: bash
+        run: |
+          set -euo pipefail
+          flags=()
+          if [[ "$TARGET" == arm-p181 ]]; then flags=(--shard "$SHARD"); fi
+          python3 -B scripts/certificates.py "$TARGET" --out delivery "${flags[@]}"
+      - name: Install the locked Lean toolchain for an explicit source run
+        if: inputs.target == 'gibbs-source' || inputs.target == 'tao'
+        run: |
+          curl -fsSL --retry 3 https://raw.githubusercontent.com/leanprover/elan/v4.1.2/elan-init.sh -o "$RUNNER_TEMP/elan-init.sh"
+          echo "4bacca9502cb89736fe63d2685abc2947cfbf34dc87673504f1bb4c43eda9264  $RUNNER_TEMP/elan-init.sh" | sha256sum --check --strict
+          sh "$RUNNER_TEMP/elan-init.sh" --default-toolchain none -y
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+      - name: Check Lean sources and ordinary consumers
+        if: inputs.target == 'gibbs-source' || inputs.target == 'tao'
+        run: python3 -B scripts/rebuild.py "$TARGET" --out delivery
+      - name: Verify the final evidence inventory
+        run: |
+          cd delivery
+          sha256sum --check --quiet SHA256SUMS
+          echo "Target $TARGET at $GITHUB_SHA" >> "$GITHUB_STEP_SUMMARY"
+          sha256sum SHA256SUMS >> "$GITHUB_STEP_SUMMARY"
+          cat report.json
+      - name: Upload only verified output
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
+        with:
+          name: ${{ inputs.target }}-${{ github.run_id }}-${{ github.run_attempt }}
+          path: delivery/
+          if-no-files-found: error
+          compression-level: 1
+          retention-days: 30

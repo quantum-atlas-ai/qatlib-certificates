@@ -1,0 +1,8 @@
+.lake/
+__pycache__/
+*.pyc
+.dist/
+.work/
+delivery/
+Qatlib/Concepts/
+Qatlib/Foundations/

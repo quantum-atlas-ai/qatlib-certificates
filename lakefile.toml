@@ -1,0 +1,52 @@
+name = "Qatlib"
+version = "2026.12.9"
+keywords = [
+  "lean4",
+  "quantum-computing",
+  "quantum-information",
+  "theorem-proving",
+  "quantum-algorithms",
+  "mathlib",
+  "formal-mathematics",
+  "formal-verification",
+]
+defaultTargets = ["Qatlib"]
+platformIndependent = true
+allowNonModules = true
+lintDriver = "lint"
+
+[leanOptions]
+autoImplicit = false
+warningAsError = true
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "v4.35.0"
+
+[[require]]
+name = "Physlib"
+git = "https://github.com/leanprover-community/physlib.git"
+rev = "v4.35.0"
+
+[[lean_lib]]
+name = "Qatlib"
+requiresModuleSystem = true
+
+[[lean_exe]]
+name = "get_cache"
+srcDir = "scripts"
+
+[[lean_exe]]
+name = "lint"
+srcDir = "scripts"
+
+[[lean_exe]]
+name = "audit"
+srcDir = "scripts"
+supportInterpreter = true
+
+[[lean_exe]]
+name = "cache"
+root = "QatlibCache"
+srcDir = "scripts"

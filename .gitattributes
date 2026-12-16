@@ -1,0 +1,3 @@
+*.sig binary
+*.gz binary
+*.lean text eol=lf

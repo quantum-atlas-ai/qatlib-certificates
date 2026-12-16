@@ -1,0 +1,130 @@
+{
+  "arm-9053": {
+    "assets": {
+      "9053-proof-v1.tar.zst": {
+        "bytes": 312125842,
+        "sha256": "acb1ff99c05cc041639af86d60d5c0f9dcff7bed1eb0c5d6af449094a340b086"
+      },
+      "9053-proof-v1.tar.zst.sha256": {
+        "bytes": 88,
+        "sha256": "abe7a3ae2e1684c278b36902938ed74606400c33713f9ba69f88c0ff177d6ac1"
+      }
+    },
+    "commit": "91a4a17b33354712c3c2c7c37b0f8b436fef9f99",
+    "files": {
+      "LICENSE": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+      "README.md": "6ffe91c827cebf7c2951d312d62e6c802b842ccde44f65160e00b96c1bb7d54c",
+      "lake-manifest.json": "df0943eb9f6ba3378f09e114f1f86c7d175542863717c5b0c23d97c0783dd274",
+      "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c"
+    },
+    "kind": "release",
+    "release_id": 450838599,
+    "repo": "quantum-atlas-ai/armillary-lean",
+    "scope": "Published upstream proof files. No local Lean replay in the catalogue check.",
+    "tag": "proof-9053-v1"
+  },
+  "arm-p181": {
+    "assets": {
+      "p181-common.tar.zst": {
+        "bytes": 4225919,
+        "sha256": "431e1634baad6b413fc7d65272fb638a3233e5ffead0d3d9feca65dd990f1ad1"
+      },
+      "p181-manifest.json": {
+        "bytes": 2806339,
+        "sha256": "77e2b909b04bd3877dc52bbc2695aae48f73ce8ea11ed26247b61434e9011384"
+      },
+      "p181-shard-00.tar.zst": {
+        "bytes": 1020120746,
+        "sha256": "3e6627378dda06405b73e73c55552a5f117e7f5a1ccc0faf5ff07d140c3c4450"
+      },
+      "p181-shard-01.tar.zst": {
+        "bytes": 975488422,
+        "sha256": "0bd936df14b007e3fe93db90bb7036db4bc659b294b0c9c5c8e17b0950819bff"
+      },
+      "p181-shard-02.tar.zst": {
+        "bytes": 726509513,
+        "sha256": "ae3a951289a0e8af835f3cb32dc944cec6f5f012b6880f3e312a0ccb158f7ff8"
+      },
+      "p181-shard-03.tar.zst": {
+        "bytes": 702178945,
+        "sha256": "b6128da4ca77544758297d5bb65c5c7b6b6ee5e0394debbb579026b7940b7212"
+      },
+      "p181-shard-04.tar.zst": {
+        "bytes": 695290549,
+        "sha256": "754e8393253c6d181383a872da23672f6e2b99d3594e79198b7024dba5b06a82"
+      },
+      "p181-shard-05.tar.zst": {
+        "bytes": 592965766,
+        "sha256": "02ed96a55e8de8f4800b3e8cd555a2e781626bbf2489eefd9606ab62eaf4e3ca"
+      },
+      "p181-shard-06.tar.zst": {
+        "bytes": 592849719,
+        "sha256": "6ebede77f899aab0f379c90cb269c8b681686e15d3658a689a85eb58d6d09242"
+      },
+      "p181-shard-07.tar.zst": {
+        "bytes": 588492600,
+        "sha256": "d37bd7bacfa7971004a90683398a13303d11204dd1e9b1db87678756c7d564bf"
+      },
+      "p181-shard-08.tar.zst": {
+        "bytes": 577709380,
+        "sha256": "e6203dacac433fbd80b76bd3069fc1345a31567ea0cfe8ca06bf8a3a1009fd57"
+      },
+      "p181-shard-09.tar.zst": {
+        "bytes": 575462266,
+        "sha256": "d93289acafb3edc5d3911beab4f0cd6b1c70e27a592fe4d4ee055cf6cbc422c2"
+      },
+      "p181-shard-10.tar.zst": {
+        "bytes": 583479437,
+        "sha256": "47a2b9423ee6c80147142c879bbfe55fc446c660fefe343e84325491b885a451"
+      },
+      "p181-shard-11.tar.zst": {
+        "bytes": 579638180,
+        "sha256": "dfa1063d4541f9b72a0bceae3069f5c63e25c43112197bdb2195762eec2996c2"
+      },
+      "p181-shard-12.tar.zst": {
+        "bytes": 583181265,
+        "sha256": "23444bae2c4843295e87429f91b579b8f0ca6d89060957bd3dec1eb2cada8624"
+      },
+      "p181-shard-13.tar.zst": {
+        "bytes": 577437477,
+        "sha256": "ce7f85b01cf2e5020467ba7691d6e3f649a8e90a61f0e741acfef0c1483b9e63"
+      },
+      "p181-shard-14.tar.zst": {
+        "bytes": 576535281,
+        "sha256": "f42a3920212223c914908df2d374ad289a775988d94b1c706cd86c148cb79bce"
+      },
+      "p181-shard-15.tar.zst": {
+        "bytes": 576751966,
+        "sha256": "efed4c387a2c3163d720eb48d0129240ca2a777e8b60bd83fb12e95aae18593a"
+      }
+    },
+    "commit": "66255a1b461284cada02f2a31c123d06cdb2b65d",
+    "files": {
+      "LICENSE": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+      "README.md": "fa430ac8d4368e7cdd10512bfe4d1d8a954bb237d19aa7ed770801e1554681aa",
+      "lake-manifest.json": "df0943eb9f6ba3378f09e114f1f86c7d175542863717c5b0c23d97c0783dd274",
+      "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c"
+    },
+    "kind": "release",
+    "release_id": 454121329,
+    "repo": "quantum-atlas-ai/armillary-lean",
+    "scope": "Published upstream proof files. No local Lean replay in the catalogue check.",
+    "tag": "p181-proof-v1"
+  },
+  "mub": {
+    "commit": "bd4e228e362133253e994ea16e140f7a4d7ce73f",
+    "files": {
+      "LICENSE": "c338b6f1621958910e4c26378ba6f4044a85d65a5ff3db849ef2a0daf7f8aae7",
+      "QatlibOpenQuestions/OpenQuestions/MUB6/AtlasMaximum.lean": "a94920494ea1980250b7dc3aaec485817f572bcfc8894763032f5283d077fec8",
+      "QatlibOpenQuestions/OpenQuestions/MUB6/CompleteAtlasMaximum.lean": "2c09a8632a755863733a1a6228770de87936c69e283657fcfe639068a359742d",
+      "README.md": "42b10d59def7e66437ca14aa128cb01cd070f8a5d592b20fd9f878de9b4d5702",
+      "lake-manifest.json": "e3212c8d273aeab6d5cc08ba1119d34580e5beb3488a6a353d0fca22d7354bca",
+      "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
+      "verification/QatlibOpenQuestionsTests/MUB6AtlasMaximumRegression.lean": "30887571bd874903d25c9da508e937994d6332c8fad44ae1206c852ddba5fc15"
+    },
+    "kind": "source",
+    "repo": "quantum-atlas-ai/NoFourMUBLean",
+    "scope": "Research snapshot. The three-basis lower bound and a conditional reduction are included. Exclusion of four bases in dimension six remains open in this snapshot.",
+    "tag": "certificates-snapshot-2026-12-16"
+  }
+}

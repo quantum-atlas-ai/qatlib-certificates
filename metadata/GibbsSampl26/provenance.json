@@ -1,0 +1,23 @@
+{
+  "assessment_references": 1,
+  "direct_claim_bindings": 0,
+  "extraction": "pdftotext -layout",
+  "files": {
+    "declarations.csv": "c984350facc82fbec38a94e6e777526ed86a7d0feba7206609174dbb48d56458",
+    "evidence.json": "14d67712c9ca3eada66852655ffea39a55f1558fc09e0910d70e1901e0029a32",
+    "modules.csv": "8997a4b86d9ac358d2c7b01d95de362e4a216e1fa8e02a4c770708f2c25012eb"
+  },
+  "metadata_commit": "d8d189276c3e11fe328f5908eab90ef652e12d97",
+  "metadata_tag": "v4.0.6",
+  "modules": 213,
+  "original_declarations_sha256": "785d5ff33ba1746fb47621769c63700d38b873e13f2ad1eb2cb30f40a065bf4b",
+  "original_paper_sha256": "3bc66aaffff6b3d34e9652ea8b204a2a0e4623536edcb40333aa65a03bffd1c5",
+  "paper_id": "GibbsSampl26",
+  "public_commit": "5f72bfa81db6e7b64c60b39397577722c660e150",
+  "reference": "Previously released declarations and supplemental evidence. Verification of a new run requires its own build and audit.",
+  "source_layout_text_sha256": "2a92de32c970dd562ab2df329710355a296a1317e0495d63d7dad8b252f18523",
+  "source_pdf_sha256": "ab40f9e7e890440089918cc2da92a5ca7797409cc250af3317f5851f08806463",
+  "source_url": "https://arxiv.org/abs/2604.22996v2",
+  "supplemental_results": 1293,
+  "theorem_bindings": 2116
+}
