@@ -1,8 +1,14 @@
-# Qatlib certificates
+<div align="center">
 
-[Run a certificate](https://github.com/quantum-atlas-ai/qatlib-certificates/actions/workflows/certificates.yml) · [中文说明](README.zh.md) · [Pinned sources](catalogue.json)
+# Qatlib · Computational certificates
 
-This repository separates computational certificates from the default Qatlib build. It stores selected Lean sources and points to proof data maintained by other projects. A [manual workflow](.github/workflows/certificates.yml) checks one selection and uploads a GitHub Actions artifact on success. Pushes, tags, pull requests and schedules do not start it.
+[简体中文](README.zh.md) · [Run a check](https://github.com/quantum-atlas-ai/qatlib-certificates/actions/workflows/certificates.yml) · [Catalogue](catalogue.json) · [Apache-2.0](LICENSE) · [NOTICE](NOTICE)
+
+</div>
+
+This library provides computational certificates for [Qatlib](https://github.com/quantum-atlas-ai/qatlib). It includes local Lean 4 proofs and references to pinned upstream releases. Certificates are optional and independent of the default Qatlib build. See the [paper library](https://quantum-atlas-ai.github.io/qatlib/en/papers.html) for papers and findings.
+
+The [verification workflow](.github/workflows/certificates.yml) runs only when you select a target manually. Successful runs publish a GitHub Actions artifact.
 
 ## Choose a target
 
